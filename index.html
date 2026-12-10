@@ -1,108 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>2026 暖冬亲子纯电自驾双方案｜西双版纳 &amp; 北海</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#162934">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>冬日南行 · 2026 家庭纯电自驾路书</title>
 <style>
-* { box-sizing: border-box; }
-body { margin: 0; font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, "Microsoft YaHei", sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.6; }
-.hero { background: linear-gradient(135deg, #0c2620 0%, #0f1f33 100%); color: #fff; padding: 32px 18px 28px 18px; text-align: center; }
-.hero .kicker { font-size: 11px; letter-spacing: 2.5px; color: #94a3b8; margin-bottom: 8px; }
-.hero h1 { margin: 0 0 8px 0; font-size: 23px; }
-.hero p { margin: 0 auto; max-width: 640px; font-size: 13.5px; color: #cbd5e1; }
-.wrap { max-width: 960px; margin: -18px auto 36px auto; padding: 0 14px; }
-.cards { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 20px; }
-@media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
-.card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 24px rgba(15,23,42,0.08); border: 1px solid #e2e8f0; display: flex; flex-direction: column; }
-.card-top { padding: 18px 18px 14px 18px; color: #fff; }
-.card-top.banna { background: linear-gradient(135deg, #064e3b, #047857 65%, #d97706); }
-.card-top.beihai { background: linear-gradient(135deg, #0f1f33, #0369a1 65%, #0ea5e9); }
-.pill { display: inline-block; background: rgba(255,255,255,0.22); padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-bottom: 8px; }
-.card-top h2 { margin: 0 0 4px 0; font-size: 19px; }
-.card-top .sub { font-size: 12.5px; opacity: 0.92; }
-.card-body { padding: 16px 18px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
-.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; background: #f8fafc; padding: 10px; border-radius: 10px; margin-bottom: 12px; text-align: center; }
-.metrics .v { font-size: 16px; font-weight: 700; color: #0f172a; }
-.metrics .k { font-size: 11px; color: #64748b; }
-.list { margin: 0 0 16px 0; padding-left: 18px; font-size: 13px; color: #334155; }
-.list li { margin-bottom: 5px; }
-.btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.btn { display: inline-block; text-align: center; padding: 11px 10px; border-radius: 9px; font-size: 13.5px; font-weight: 700; text-decoration: none; }
-.btn.primary-g { background: #047857; color: #fff; }
-.btn.primary-b { background: #0284c7; color: #fff; }
-.btn.outline { background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; }
-.box { background: #fff; border-radius: 12px; padding: 16px 18px; border: 1px solid #e2e8f0; font-size: 13px; color: #334155; }
-.box h3 { margin: 0 0 8px 0; font-size: 15px; color: #0f172a; }
-footer { text-align: center; font-size: 11.5px; color: #64748b; padding: 10px 14px 26px 14px; }
+*{box-sizing:border-box}
+body{margin:0;color:#1a3338;background:#f5f2e8;font:15.5px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif}
+a{color:inherit;text-decoration:none}
+.mast{background:#162934;color:#fffaf0;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(22,41,52,0.16)}
+.mast>div,main{max-width:1120px;margin:auto}
+.mast>div{display:flex;align-items:center;justify-content:space-between;padding:12px clamp(14px,3vw,26px)}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Songti SC",serif;font-size:19px;font-weight:700;letter-spacing:.04em}
+.stamp{height:30px;width:30px;background:#e8ba62;border-radius:7px 7px 7px 2px;color:#162934;display:grid;place-items:center}
+.stamp svg{width:22px;height:22px}
+.mast-nav{display:flex;gap:8px;align-items:center}
+.mast a.btn{border:1px solid rgba(255,250,240,0.42);border-radius:5px;font-size:13px;padding:5px 12px;transition:.16s;white-space:nowrap}
+.mast a.btn:hover{background:rgba(255,250,240,0.12);border-color:#e8ba62;color:#e8ba62}
+main{padding:30px clamp(14px,3vw,26px) 38px}
+.lead{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;margin:4px 0 24px}
+.lead p{font-weight:600;color:#365b59;font-size:12.5px;letter-spacing:.08em}
+.lead h1{font-size:clamp(36px,5.2vw,66px);font-weight:700;letter-spacing:.04em;line-height:1.12;margin-top:6px;color:#142830}
+.date{border-left:3px solid #c19349;padding:2px 0 2px 14px;color:#465b58;font-size:13px;white-space:nowrap}
+.date b{font:700 clamp(18px,2.3vw,29px) "Avenir Next","PingFang SC",sans-serif;display:block;color:#1e353c;letter-spacing:.02em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:#fffdf6;border:1px solid #c7cfc3;border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(22,41,52,0.06);transition:transform .2s,box-shadow .2s}
+article:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(22,41,52,0.10)}
+.pic{position:relative;isolation:isolate;display:block;height:clamp(210px,24vw,292px);color:#fffdf5;background:#1f4345;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s ease}
+article:hover .pic img{transform:scale(1.03)}
+.pic::after{content:"";z-index:-1;position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,38,44,0.88) 0%,rgba(16,38,44,0.28) 52%,transparent 85%)}
+.pic>div{position:absolute;left:22px;right:22px;bottom:18px}
+.pic small{letter-spacing:.16em;font-size:11px;font-weight:600;color:#f3d28f;display:block;margin-bottom:2px}
+.pic h2{font-size:clamp(34px,3.8vw,50px);line-height:1.15;letter-spacing:.06em;font-weight:700}
+.pic p{font-size:13px;margin-top:4px;opacity:.92}
+.copy{padding:18px 22px 20px;flex:1;display:flex;flex-direction:column}
+.copy h3{font-size:21px;line-height:1.35;margin:0 0 8px;color:#152c33}
+.stay{font-size:13.5px;color:#4a605a;line-height:1.65;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chips span{font-size:11.5px;padding:2px 8px;border-radius:4px;background:#eef2e8;color:#274c48;border:1px solid #d4ddd0;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto}
+.links a{min-height:39px;display:inline-flex;align-items:center;padding:5px 13px;font-size:13.5px;font-weight:600;border:1px solid #aabdb2;border-radius:5px;transition:.15s}
+.links a:hover{border-color:#162934;background:#f2efe4}
+.links .mainlink{border-color:#265442;background:#265442;color:#fff}
+.links .mainlink:hover{background:#1d4234;border-color:#1d4234}
+.sea .links .mainlink{border-color:#195861;background:#195861;color:#fff}
+.sea .links .mainlink:hover{background:#13434a;border-color:#13434a}
+.atlas{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:18px 24px;margin-top:20px;background:#162934;color:#fff8e8;border-radius:7px;transition:.18s}
+.atlas:hover{background:#1d3644}
+.atlas h3{font-size:22px;letter-spacing:.03em;margin-bottom:3px}
+.atlas p{font-size:13px;color:#cbd7d4}
+.atlas .arr{font-size:24px;color:#e8ba62}
+.compare{margin:28px 0 10px}
+.compare h3{font-size:24px;margin:0 0 12px;color:#142830}
+.compare table{width:100%;border-collapse:collapse;text-align:left;background:#fffdf6;border:1px solid #c9d0c4;border-radius:6px;overflow:hidden}
+.compare th,.compare td{border-bottom:1px solid #dde2d6;padding:10px 14px;vertical-align:top;font-size:14px;line-height:1.6}
+.compare thead{color:#1c4146;background:#e6ece1}
+.compare th:first-child{width:18%}
+.compare tbody th{font-weight:700;color:#39524b;background:#faf8f0}
+.note{margin-top:10px;font-size:12px;color:#556862;line-height:1.65}
+@media(max-width:720px){
+  main{padding-top:18px}
+  .lead{display:block;margin:0 0 16px}
+  .lead h1{font-size:38px}
+  .date{display:flex;align-items:baseline;gap:10px;margin-top:10px;padding-left:10px;border-left-width:2.5px}
+  .date b{font-size:16px}
+  .duo{grid-template-columns:1fr;gap:15px}
+  .pic{height:185px}
+  .pic h2{font-size:36px}
+  .copy{padding:14px 16px 16px}
+  .copy h3{font-size:19px}
+  .atlas{padding:15px 16px}
+  .atlas h3{font-size:19px}
+  .compare th,.compare td{padding:8px 8px;font-size:12.5px}
+  .compare th:first-child{width:21%}
+}
 </style>
 </head>
 <body>
-<div class="hero">
-  <div class="kicker">2026.12.19 — 12.27 · 9天8晚 · 2大1小(2岁) · 双司机纯电</div>
-  <h1>暖冬亲子纯电自驾双方案</h1>
-  <p>重庆城区出发不走回头路大环线 · 29 页杂志级中文 PDF 手册 + 手机交互标注地图（高德底图直连 · 已隐藏家庭精确住址）</p>
-</div>
-<div class="wrap">
-  <div class="cards">
-    <div class="card">
-      <div class="card-top banna">
-        <span class="pill">★ 暖阳首选 · 26–28℃ 穿短袖</span>
-        <h2>方案一｜西双版纳大环线</h2>
-        <div class="sub">重庆 → 昭通 → 抚仙湖 → 西双版纳(3晚) → 建水 → 兴义 → 贵阳 → 重庆</div>
-      </div>
-      <div class="card-body">
-        <div>
-          <div class="metrics">
-            <div><div class="v">2,980 km</div><div class="k">95%不走回头路</div></div>
-            <div><div class="v">26–28℃</div><div class="k">景洪白天趋势</div></div>
-            <div><div class="v">¥6.3–9.7k</div><div class="k">2大1小预算</div></div>
-          </div>
-          <ul class="list">
-            <li><strong>全平地推车：</strong>抚海湾湿地红嘴鸥、中科院植物园西区、曼听公园早逛避表演、建水双龙桥、兴义万峰林下纳灰。</li>
-            <li><strong>纯电铁律：</strong>G8511 元江 27 km 长下坡严禁 100% 满电下坡（研和只充 85%–90%）。</li>
-            <li><strong>气候优势：</strong>12/19–24 抚仙湖 20℃、建水 21℃、景洪 28℃，晴朗干爽体验最佳。</li>
-          </ul>
-        </div>
-        <div class="btns">
-          <a class="btn primary-g" href="banna_map.html">打开手机地图</a>
-          <a class="btn outline" href="banna-9day-handbook.pdf" target="_blank">下载 29 页 PDF</a>
-        </div>
-      </div>
+<header class="mast">
+  <div>
+    <span class="brand">
+      <span class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M4 24 13 6l4 10 4-7 7 15M8 25l8-5 5 3-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      南行路书
+    </span>
+    <div class="mast-nav">
+      <a class="btn" href="map/index.html">打开路线地图 ↗</a>
     </div>
+  </div>
+</header>
 
-    <div class="card">
-      <div class="card-top beihai">
-        <span class="pill">少开 420 km · 看海+红树林</span>
-        <h2>方案二｜北海桂黔大环线</h2>
-        <div class="sub">重庆 → 贵阳 → 靖西鹅泉 → 明仕田园 → 北海(3晚) → 柳州 → 荔波 → 都匀 → 重庆</div>
-      </div>
-      <div class="card-body">
-        <div>
-          <div class="metrics">
-            <div><div class="v">2,560 km</div><div class="k">西进东出环线</div></div>
-            <div><div class="v">12–22℃</div><div class="k">北海阴雨趋势</div></div>
-            <div><div class="v">¥5.9–9.2k</div><div class="k">2大1小预算</div></div>
-          </div>
-          <ul class="list">
-            <li><strong>全平地推车：</strong>靖西鹅泉、明仕田园绿道/竹筏、北海银滩、金海湾红树林木栈道、老街骑楼避雨、荔波小七孔西进东出。</li>
-            <li><strong>路况优势：</strong>无高海拔长下坡，贵广高速服务区充电 100% 全覆盖（钦州西/大娄山 600kW 超充）。</li>
-            <li><strong>行前提醒：</strong>删涠洲岛防风浪停航；12/16 复核北海是否转晴。</li>
-          </ul>
-        </div>
-        <div class="btns">
-          <a class="btn primary-b" href="beihai_map.html">打开手机地图</a>
-          <a class="btn outline" href="beihai-9day-handbook.pdf" target="_blank">下载 29 页 PDF</a>
-        </div>
-      </div>
+<main>
+  <div class="lead">
+    <div>
+      <p>重庆城区出发 · 两大一小（2岁）· 双司机纯电不走回头路</p>
+      <h1>冬日南行</h1>
+    </div>
+    <div class="date">
+      <b>2026.12.19 — 12.27</b>
+      9天8晚，27日白天稳妥到家
     </div>
   </div>
 
-  <div class="box">
-    <h3>临行前 3 天（12/16）二选一决策建议</h3>
-    因为两版均为双司机自驾、无需抢火车票，建议默认锁定 <strong>西双版纳大环线</strong>（28℃ 暖阳稳定性最高），并在 <strong>12/16</strong> 复核中国天气网精准短期预报：若广西转晴升温至 20℃+ 且您更想带宝宝挖银滩细沙，随时可无缝切至 <strong>北海大环线</strong>！
+  <div class="duo">
+    <article>
+      <a href="banna/index.html" class="pic">
+        <img src="assets/banna-cover.jpg" alt="西双版纳热带植物园清晨池水与热带棕榈倒影">
+        <div>
+          <small>云南 · 滇南暖阳首选</small>
+          <h2>西双版纳</h2>
+          <p>抚仙湖红嘴鸥 / 勐仑植物园西区 / 建水双龙桥 / 兴义万峰林</p>
+        </div>
+      </a>
+      <div class="copy">
+        <h3>在景洪慢住三晚，穿短袖看雨林</h3>
+        <div class="chips">
+          <span>约 2,980 km</span><span>景洪 14–28℃</span><span>95% 不走回头路</span><span>¥6,300–9,700</span>
+        </div>
+        <p class="stay">重庆 → 昭通 → 抚仙湖 → 西双版纳(连住3晚) → 建水 → 兴义 → 贵阳 → 重庆。全平地推车路线，主动跳过动物表演、东区台阶与马岭河峡谷。</p>
+        <div class="links">
+          <a class="mainlink" href="banna/index.html">读版纳手册 ↗</a>
+          <a href="banna/guide.pdf" target="_blank">下载 29 页 PDF ↓</a>
+          <a href="map/index.html#banna">看地图</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="sea">
+      <a href="beihai/index.html" class="pic">
+        <img src="assets/beihai-cover.jpg" alt="北海银滩清晨温和海浪与细白沙滩">
+        <div>
+          <small>广西 · 北部湾海滨</small>
+          <h2>北海</h2>
+          <p>明仕田园 / 银滩海岸 / 金海湾红树林 / 荔波小七孔</p>
+        </div>
+      </a>
+      <div class="copy">
+        <h3>在海边住三晚，走桂黔东线回家</h3>
+        <div class="chips">
+          <span>约 2,560 km</span><span>北海 8–22℃</span><span>西进东出环线</span><span>¥5,900–9,200</span>
+        </div>
+        <p class="stay">重庆 → 贵阳 → 靖西鹅泉 → 明仕田园 → 北海(连住3晚) → 柳州 → 荔波小七孔 → 都匀 → 重庆。少开 420 km，删涠洲岛防停航，雨天无缝切老街骑楼。</p>
+        <div class="links">
+          <a class="mainlink" href="beihai/index.html">读北海手册 ↗</a>
+          <a href="beihai/guide.pdf" target="_blank">下载 29 页 PDF ↓</a>
+          <a href="map/index.html#beihai">看地图</a>
+        </div>
+      </div>
+    </article>
   </div>
-</div>
-<footer>数据核验基准：2026-12-10（中国天气网 / OSRM / 交通运输与景区官方公告）｜公开页面仅标“重庆城区”</footer>
+
+  <a class="atlas" href="map/index.html">
+    <div>
+      <h3>两条真实高速路线放在一张地图上看</h3>
+      <p>贴合 18 段真实高速公路轨迹 · 暗夜/日间高德图 · 逐日时间轴 · 一键高德导航 · 行前可勾选清单</p>
+    </div>
+    <span class="arr" aria-hidden="true">↗</span>
+  </a>
+
+  <section class="compare">
+    <h3>按你家的节奏选</h3>
+    <table>
+      <thead>
+        <tr><th scope="col">关心什么</th><th scope="col">西双版纳大环线（暖阳首选）</th><th scope="col">北海桂黔大环线（少开 420 km）</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">12/19–24 气温</th><td><strong>景洪 14–28℃</strong>、建水 7–21℃、抚仙湖 3–20℃，晴朗干爽，宝宝可穿短袖。</td><td>北海 8–22℃、崇左 7–17℃（12-10 趋势多阴雨降温），需备防风衣与雨罩。</td></tr>
+        <tr><th scope="row">全程车程</th><td>约 2,980 km，双司机全程白天不赶夜路，D8 仅 299 km 留足返程缓冲。</td><td>约 2,560 km，单日均 ≤462 km，无高海拔长下坡，D8 仅 160 km 超级缓冲。</td></tr>
+        <tr><th scope="row">平地推车游玩</th><td>抚海湾湿地红嘴鸥、中科院植物园西区电瓶车、曼听早逛、双龙桥、兴义万峰林下纳灰。</td><td>鹅泉环水步道、明仕绿道/竹筏、银滩木栈道、红树林木栈道、老街骑楼、小七孔西进东出。</td></tr>
+        <tr><th scope="row">纯电与路况红线</th><td><strong>G8511 元江 27 km 长下坡严禁 100% 满电</strong>（研和只充 85%–90%）；昭通/贵阳 09:30 后出城。</td><td>贵广高速服务区充电 100% 全覆盖（钦州西/大娄山 600kW）；贵阳/都匀 09:00–09:30 后出城。</td></tr>
+        <tr><th scope="row">临行决策建议</th><td colspan="2">两版均为自驾无需抢票：建议默认按<strong>西双版纳</strong>准备，<strong>12/16（T-3）</strong>复核中国天气网精准短期预报——若广西转晴升温至 20℃+ 且更想带娃看海挖沙，随时无缝切换北海线。</td></tr>
+      </tbody>
+    </table>
+    <p class="note">数据核验基准：2026-12-10（中国天气网 18:00 预报、OSRM 路径测算、各省交通与景区公告）。公开站点已隐藏精确家庭住址，起点统一标为“重庆城区”。实时空闲充电桩与当日天气请出发前用「e路畅通 / 顺易充 / 高德」核验。</p>
+  </section>
+</main>
 </body>
 </html>
